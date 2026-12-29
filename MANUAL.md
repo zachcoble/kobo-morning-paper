@@ -3,6 +3,28 @@
 This page is for people who are comfortable with a terminal. **New to this? Go back to the [front page](README.md).** Claude
 can do most of these steps for you.
 
+## Common questions
+
+**Is this made by Kobo?**
+No. It's an unofficial hobby project, and a Kobo update could break it.
+
+**What does it change on my Kobo?**
+One line in a settings file, so that **Sync now** also checks for your paper. Your Kobo's sync and sign-in requests then go
+through your own Cloudflare account on their way to Kobo. The project doesn't store or log them.
+
+**Will my other books still work?**
+Buying books and syncing other books haven't been tested with this yet.
+
+**Can I skip that change?**
+Yes. You can download the paper in the Kobo's web browser instead. Tell Claude you don't want the Sync button.
+
+**Can I undo it?**
+Yes. Put that one line back **before** you delete anything on Cloudflare, or your Kobo can't sync. The steps are in
+[Turn it off](#turn-it-off).
+
+**Can I share my paper?**
+Please don't. It summarizes other people's reporting and is meant for your own reading. Keep its web address private too.
+
 ## Set it up yourself
 
 You need Python 3.12 or newer, [Node.js](https://nodejs.org) 22.19 or newer, and
