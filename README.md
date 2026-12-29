@@ -76,8 +76,11 @@ the [technical guide](MANUAL.md#change-your-paper) explains each setting.
 
 ## Before you try it
 
-This is brand new. I've only tested it on my own setup: Linux and a Kobo Clara Colour. It isn't made by Kobo, and it changes
-one setting on your e-reader, which you can undo. [Here's exactly what it changes](MANUAL.md#common-questions).
+This is brand new. I've only tested it on my own setup: Linux and a Kobo Clara Colour. It isn't made by Kobo.
+
+It changes one setting on your e-reader, so syncing goes through your own Cloudflare account. You can undo it. I haven't tested
+buying books or syncing your other books with it yet. [Here's exactly what it changes](MANUAL.md#common-questions), and how to
+skip that part.
 
 Claude can also get a story wrong, so check the source on anything important.
 
