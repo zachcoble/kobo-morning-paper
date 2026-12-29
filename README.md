@@ -2,39 +2,48 @@
 
 # Kobo Morning Paper
 
-**A newspaper made just for you, on your Kobo e-reader.** You choose the topics. Claude, an AI, reads the news and writes a
-15-minute paper. You tap **Sync now**, and it shows up like any other book.
+I wanted to wake up, grab my Kobo and read a newspaper made for me. So I built one with Claude Code.
 
-### [⬇️ Download](../../archive/refs/heads/main.zip) &nbsp;·&nbsp; [🚀 Set it up](#-set-it-up) &nbsp;·&nbsp; [🔧 Technical guide](MANUAL.md)
+You pick the topics. Claude reads the news and writes a 15-minute paper. You tap **Sync now**, and it's on your Kobo.
 
-## ☕ Why you'll like it
+**[Download](../../archive/refs/heads/main.zip)** &nbsp;/&nbsp; **[Set it up](#make-your-own)** &nbsp;/&nbsp; **[Technical guide](MANUAL.md)**
 
-- 🎯 **It's about what you like.** More science, less politics, your favorite sites: just ask
-- 📵 **No phone, no scrolling.** Just a short paper with a beginning and an end
-- 🌙 **It can run every morning by itself,** even with your computer off
-- 🔗 **Every story links to its source,** so you can check it. AI does make mistakes
+## Why I made it
 
-## 📰 How it works
+I saw people on Twitter making their own newspapers and wanted one for my e-reader. I had a few rules:
 
-| 1. Collect | 2. Write | 3. Read |
-|:---:|:---:|:---:|
-| It gathers stories from about 20 free news sites | Claude picks the best and sums them up in plain words | You tap **Sync now** on your Kobo |
+- **It has to look like a real newspaper.** Color, photos, sections and a front page, not a wall of text.
+- **It has to be easy.** Tap **Sync now** and there's a new paper. That's it.
+- **It has to work anywhere.** My first version ran on a server at my house. I scrapped that, so now nothing has to stay on
+  at home.
+- **Other people should be able to copy it,** even if they've never written a line of code.
 
-## 🧰 What you need
+Mine is called *The Morning Uplink*, and it covers US news, tech and AI, and homelab stuff. Name yours whatever you want and
+fill it with whatever you're into.
 
-- 📖 **A Kobo e-reader** and its USB cable
-- 💻 **A computer** for the setup
-- 🤖 **A [Claude Pro](https://claude.com/pricing) plan,** $20 a month
-- 🆓 **Free accounts** on [GitHub](https://github.com/signup) and [Cloudflare](https://dash.cloudflare.com/sign-up), which make and deliver the paper
+## How it works
 
-## 🚀 Set it up
+1. **It collects.** New stories come in from about 20 free news sites.
+2. **Claude writes.** It picks the best ones and sums them up in plain words, with a link to every source.
+3. **You read.** Tap **Sync now** and the paper shows up like any other book.
 
-**You don't need to know how to code.** Claude Code is an app that does the technical steps for you.
+Once it's set up, it can run every morning by itself, even with your computer off.
 
-1. **Install** [Claude Code](https://code.claude.com/docs) and sign in with your Claude account.
-2. **[Download this project](../../archive/refs/heads/main.zip)** and unzip it.
-3. **Open** the unzipped folder in Claude Code.
-4. **Paste this** and press Enter:
+## What you need
+
+- A Kobo e-reader and its USB cable
+- A computer for the setup
+- A [Claude Pro](https://claude.com/pricing) plan, $20 a month
+- Free [GitHub](https://github.com/signup) and [Cloudflare](https://dash.cloudflare.com/sign-up) accounts, which make and deliver the paper
+
+## Make your own
+
+You don't need to know how to code. Claude Code does the technical steps and stops when it needs you.
+
+1. Install [Claude Code](https://code.claude.com/docs) and sign in with your Claude account.
+2. [Download this project](../../archive/refs/heads/main.zip) and unzip it.
+3. Open the unzipped folder in Claude Code.
+4. Paste this and press Enter:
 
 ```
 Read SETUP.md in this folder and help me set up my own daily Kobo newspaper.
@@ -43,15 +52,18 @@ Stop and wait when you need me to sign in, make a choice or plug in my Kobo.
 Never ask me to paste a password or key into this chat.
 ```
 
-Claude walks you through the rest and stops whenever it needs you.
+## Before you try it
 
-> [!NOTE]
-> **This is a new, unofficial hobby project.** So far it's only been tested on Linux with a Kobo Clara Colour. Setup changes one
-> Kobo setting, which you can undo. [See what it changes and other common questions](MANUAL.md#common-questions).
+This is brand new. I've only tested it on my own setup: Linux and a Kobo Clara Colour. It isn't made by Kobo, and it changes
+one setting on your e-reader, which you can undo. [Here's exactly what it changes](MANUAL.md#common-questions).
+
+Claude can also get a story wrong, so check the source on anything important.
+
+If you try it and get stuck, [tell me where](../../issues). I want to make this easier.
+
+**Zach Coble** &nbsp;/&nbsp; [GitHub](https://github.com/zachcoble) &nbsp;/&nbsp; [X](https://x.com/ZachCoble)
 
 ## Credits
-
-Made by [Zach Coble](https://github.com/zachcoble) with Claude Code.
 
 - **Eclipse photo in the picture above:** [Thomas Shahan](https://commons.wikimedia.org/wiki/File:4-8-2024_total_solar_eclipse_totality_w-_corona_and_plasma_-_Heavener,_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg),
   [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped with stronger colors. The pages are from a real sample
