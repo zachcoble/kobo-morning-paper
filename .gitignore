@@ -1,0 +1,10 @@
+work/
+tools/
+__pycache__/
+issues/*.epub
+.wrangler/
+issues/*.json
+issues/*.png
+# the sample issue shown in the README
+!issues/2026-12-28.json
+!issues/2026-12-28-preview.png

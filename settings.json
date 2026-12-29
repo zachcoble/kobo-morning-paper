@@ -1,0 +1,49 @@
+{
+  "name": "The Morning Uplink",
+  "timezone": "America/Chicago",
+  "minutes": 15,
+  "reader": "Works in IT. Likes interesting US news that is not only politics, tech and AI, security, homelab and Linux. No sports or local news.",
+  "model": "sonnet",
+  "photos": 5,
+  "keep_days": 30,
+  "sync_button": true,
+  "sections": {
+    "us": {
+      "title": "US News",
+      "color": "#a3121a"
+    },
+    "tech": {
+      "title": "Tech and AI",
+      "color": "#0b4a99"
+    },
+    "it": {
+      "title": "IT, Security and Homelab",
+      "color": "#0a6b3d"
+    }
+  },
+  "max_age_hours": 40,
+  "sources": [
+    {"name": "NPR", "section": "us", "url": "https://feeds.npr.org/1003/rss.xml"},
+    {"name": "PBS NewsHour", "section": "us", "url": "https://www.pbs.org/newshour/feeds/rss/headlines", "body": "//div[contains(@class,'body-text')]"},
+    {"name": "CBS News", "section": "us", "url": "https://www.cbsnews.com/latest/rss/us"},
+    {"name": "BBC News", "section": "us", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
+    {"name": "ProPublica", "section": "us", "url": "https://www.propublica.org/feeds/propublica/main", "max_age_hours": 96},
+    {"name": "Smithsonian Magazine", "section": "us", "url": "https://www.smithsonianmag.com/rss/latest_articles/", "max_age_hours": 72},
+    {"name": "The Conversation", "section": "us", "url": "https://theconversation.com/us/articles.atom"},
+    {"name": "Ars Technica", "section": "tech", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+    {"name": "The Verge", "section": "tech", "url": "https://www.theverge.com/rss/index.xml"},
+    {"name": "TechCrunch", "section": "tech", "url": "https://techcrunch.com/feed/"},
+    {"name": "Hacker News", "section": "tech", "url": "https://hnrss.org/frontpage?points=150"},
+    {"name": "Simon Willison", "section": "tech", "url": "https://simonwillison.net/atom/everything/"},
+    {"name": "BleepingComputer", "section": "it", "url": "https://www.bleepingcomputer.com/feed/"},
+    {"name": "Krebs on Security", "section": "it", "url": "https://krebsonsecurity.com/feed/", "max_age_hours": 96},
+    {"name": "The Register", "section": "it", "url": "https://www.theregister.com/headlines.atom"},
+    {"name": "CISA advisories", "section": "it", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "max_age_hours": 96},
+    {"name": "Azure updates", "section": "it", "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss"},
+    {"name": "Phoronix", "section": "it", "url": "https://www.phoronix.com/rss.php", "body": "//div[@class='content']"},
+    {"name": "LWN", "section": "it", "url": "https://lwn.net/headlines/rss"},
+    {"name": "ServeTheHome", "section": "it", "url": "https://www.servethehome.com/feed/", "max_age_hours": 96},
+    {"name": "selfh.st", "section": "it", "url": "https://selfh.st/rss/", "max_age_hours": 96},
+    {"name": "Fedora Magazine", "section": "it", "url": "https://fedoramagazine.org/feed/", "max_age_hours": 96}
+  ]
+}

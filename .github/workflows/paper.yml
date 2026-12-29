@@ -1,0 +1,75 @@
+name: Make the paper
+# Runs only when you press "Run workflow". For a paper every morning, take the "# " off the two schedule lines below.
+# The time is UTC, so change the 8 to suit where you live: 8:13 UTC is 2:13 AM US Central in winter and 3:13 AM in
+# summer. GitHub can start an hour or two late.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "13 8 * * *"
+
+permissions:
+  contents: read
+concurrency: paper
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.day.outputs.go }}
+    steps:
+      - id: day
+        name: Wait for the first morning, if START_ON (a date like 2026-12-30) is set as a repository variable
+        env:
+          START_ON: ${{ vars.START_ON }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          go=yes
+          if [[ "$EVENT" == schedule && -n "$START_ON" && "$(date -u +%F)" < "$START_ON" ]]; then go=no; fi
+          echo "go=$go" | tee -a "$GITHUB_OUTPUT"
+  paper:
+    needs: check
+    if: needs.check.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      READY: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' && secrets.KOBO_DAILY_PATH != '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with: # remembers past issues, so stories don't repeat
+          path: issues/*.json
+          key: issues-${{ github.run_id }}
+          restore-keys: issues-
+      - name: Get ready
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends python3-lxml python3-pil fonts-noto-core
+          /usr/bin/python3 tests/test_paper.py
+          node --test tests/test_sync.mjs
+      - name: Check the news sources only (the secrets are not set up yet)
+        if: env.READY != 'true'
+        run: |
+          /usr/bin/python3 fetch.py feeds | grep -E '^!|after removing'
+          /usr/bin/python3 photos.py search "lighthouse" | wc -l
+          /usr/bin/python3 fetch.py articles $(/usr/bin/python3 -c "
+          import json; seen = {}
+          for i in json.load(open('work/candidates.json'))['items']: seen.setdefault(i['source'], i['id'])
+          print(*seen.values())")
+      - name: Write the paper
+        if: env.READY == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install --global --silent @anthropic-ai/claude-code@2.1.358
+          /usr/bin/python3 daily.py
+      - name: Publish it to the private page
+        if: env.READY == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          KOBO_DAILY_PATH: ${{ secrets.KOBO_DAILY_PATH }}
+        run: /usr/bin/python3 publish.py --deploy

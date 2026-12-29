@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-28",
+ "edition": "Sample issue",
+ "stories": [
+  {
+   "section": "us",
+   "ids": [
+    "14837f49",
+    "674254e4",
+    "4628f43f"
+   ],
+   "headline": "US jets strike Havana shipyard in first direct attack on Cuba's government",
+   "body": [
+    "American F-35s bombed a naval shipyard in the Port of Havana at about 2 a.m. Eastern on Monday. US officials say the strikes hit four warehouse units where Cuba's military kept aerial and underwater attack drones. Cuba's president said one person was hurt and called the attack unjustified.",
+    "President Trump said the weapons could have threatened the United States. Pressed for proof of an imminent attack, he said his team had not found a statement that Cuba planned one, but had a strong indication that something would have happened eventually. Cuba says it has never acquired or built weapons to attack US territory.",
+    "Officials described the operation as limited, with no more strikes planned. Trump has not ruled out going further, particularly if Cuba hits back. Cuba's foreign minister said diplomatic relations are broken and that US diplomats will be given a deadline to leave.",
+    "The attack follows months of pressure. The administration has tightened sanctions and intercepted fuel shipments to an island already short of power and medicine. In April, US prosecutors charged former leader Raul Castro over the downing of two planes in 1996. Trump also pointed to the operation that captured Venezuela's Nicolás Maduro almost a year ago.",
+    "In Washington, most Democrats called the strikes illegal because Congress did not approve them. Republican leaders backed the operation, though a handful of their members objected. Democrats take control of the House and Senate next week and plan votes meant to block further military action."
+   ],
+   "photo": {
+    "title": "File:Havana Port (40389777970).jpg",
+    "caption": "The Port of Havana."
+   }
+  },
+  {
+   "section": "us",
+   "ids": [
+    "0dcf2f30"
+   ],
+   "headline": "Nor'easter snarls holiday travel and cuts power across the East",
+   "body": [
+    "A fast-strengthening coastal storm brought heavy rain, high wind and mountain snow from the mid-Atlantic to New England on Monday. At least three people have died. Falling trees killed two people in rural Virginia and one just north of New York City.",
+    "More than 240,000 Virginia customers had no power Monday night, along with more than 150,000 in Massachusetts. New Jersey declared a state of emergency in all 21 counties, where the ground was already soaked from a record Christmas Eve storm.",
+    "The storm should keep causing trouble through Tuesday, especially along Interstate 95 from Washington to Boston. A separate run of Pacific storms is bringing flood worries to the West."
+   ],
+   "photo": {
+    "title": "File:March 2017 nor'easter 2017-03-13 1745Z.png",
+    "caption": "An earlier nor'easter forming off the East Coast, seen from space."
+   }
+  },
+  {
+   "section": "us",
+   "ids": [
+    "82ad641d"
+   ],
+   "headline": "What changes on January 1: pay, AI rules and who keeps the dog",
+   "body": [
+    "Hundreds of state laws take effect Friday. Minimum wages will rise in 16 states. Michigan has the biggest jump, from $13.73 to $15 an hour, and Washington state will have the highest rate at $17.73.",
+    "Missouri and Oklahoma are among the states that will start enforcing Medicaid work rules in January. Some lower-income adults without children at home will have to work, volunteer or take classes to keep coverage.",
+    "Illinois and New York will make developers of the largest AI models write plans for preventing catastrophes. California is banning chatbot toys for four years. Illinois judges will also be able to weigh a pet's well-being when roommates split up, including who fed and trained it.",
+    "Some of the smaller rules are the most fun to read. Larger hotels in Washington state can no longer put out little plastic shampoo bottles unless a guest asks. Connecticut stores must attach weights to helium balloons or risk a $25 fine. Oregon will let service members attend their own weddings by video."
+   ]
+  },
+  {
+   "section": "us",
+   "ids": [
+    "30cc53c7"
+   ],
+   "headline": "Wheelchair users are winning the right to fix their own chairs",
+   "body": [
+    "For Bruce Goguen of Broomfield, Colorado, a broken wheelchair can mean days in bed and a real risk of sores or pneumonia. Robin Bolduc, who is married to Goguen, told PBS they once waited weeks for a replacement $30 button. Without it he couldn't control the chair.",
+    "Colorado passed the country's first right to repair law for wheelchairs in 2022. It makes manufacturers share parts, tools, software and manuals with owners and independent technicians. Now the couple can order the button and plug it in themselves.",
+    "Advocates blame slow service on two large chains backed by private equity that bought up local providers. An industry group says companies are adding parts and remote repair tools, and that regulations also slow the work. The consumer group PIRG says it has backed 14 repair laws in 10 states, covering everything from electronics to farm equipment."
+   ]
+  },
+  {
+   "section": "us",
+   "ids": [
+    "5f61ad25"
+   ],
+   "headline": "The good news you may have missed this year",
+   "body": [
+    "CBS closed out the year with a list of things that went right. Moderna's personalized cancer vaccine, used with an existing Merck drug, cut the return of melanoma by nearly half. It still needs FDA approval, and trials for other cancers are under way.",
+    "NASA's Nancy Grace Roman Space Telescope launched in August, early and under budget. Its images cover more than 100 times the width of Hubble's, and scientists expect it to find at least 60,000 planets. About 6,000 are known today.",
+    "American elms may return too. Researchers are breeding trees that survived Dutch elm disease, and hope to begin planting seed orchards within two years.",
+    "The rest of the list ran from the practical to the heartwarming. Ranchers are trying GPS fences that could replace thousands of miles of barbed wire. A huge wildlife crossing opened near Los Angeles. And a 25-year-old pizza delivery man ran into a burning house and saved five children."
+   ]
+  },
+  {
+   "section": "us",
+   "ids": [
+    "750ddf55"
+   ],
+   "headline": "Shakespeare was sued over a £40 debt, a newly found record shows",
+   "body": [
+    "A historian has found a 1593 lawsuit accusing William Shakespeare of failing to repay £40. Benjamin Breen of UC Santa Cruz was searching digitized English court records, and used AI tools to look for hundreds of odd spellings of the name.",
+    "Two actors named beside him, Richard Burbage and Samuel Crosse, helped confirm it was the playwright. Shakespeare experts agreed. The record is over a year older than any other known document linking him with Burbage.",
+    "The software was far from perfect. It misread old handwriting, turning one spelling of the name into \"Thakespere,\" for example. Breen then took the finds to human experts, and one of them had already found a related 1594 debt record by working through the paper archives. Breen sees AI as a way to speed up searching, not a replacement for that kind of expertise.",
+    "It doesn't say what the money was for. Plague had closed London's theaters that year, so Breen's best guess is that the debt was tied to lost theater business."
+   ],
+   "photo": {
+    "title": "File:Shakespeare Droeshout 1623.jpg",
+    "caption": "The portrait from Shakespeare's First Folio."
+   }
+  },
+  {
+   "section": "us",
+   "ids": [
+    "91cf3c6a",
+    "ac1da065"
+   ],
+   "headline": "2027 in space: a long eclipse, a close asteroid and Artemis III",
+   "body": [
+    "On August 2, a total solar eclipse will cross 10 countries from Spain to Somalia. Near Luxor, Egypt, the sun will vanish for more than six minutes. Totality won't last longer than that anywhere until 2114.",
+    "Five days later, an asteroid about half a mile wide will pass at roughly the moon's distance. It poses no danger and should be visible with binoculars.",
+    "NASA hopes to launch Artemis III next summer or fall. Its four astronauts will stay in Earth orbit and practice docking with moon landers from Blue Origin and SpaceX. The rocket's core stage was rolled to the pad Monday for a January 6 fueling test, which will show whether redesigned seals stop the hydrogen leaks seen before the first two missions. A moon landing is planned for 2028 at the earliest."
+   ],
+   "photo": {
+    "title": "File:4-8-2024 total solar eclipse totality w- corona and plasma - Heavener, Oklahoma - Flickr - Thomas Shahan 3.jpg",
+    "caption": "The 2024 total solar eclipse, seen from Heavener, Oklahoma."
+   }
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "205ba10e",
+    "cff45173"
+   ],
+   "headline": "Trump won't sign the AI chip export bill, but it will become law anyway",
+   "body": [
+    "President Trump says he will let a bill limiting chip exports to China become law without his signature. He had said last week that he would sign it. A bill becomes law after 10 days without a signature if Congress is in session.",
+    "The Export Controls Modernization Act passed Congress unanimously. It bars sales of Nvidia's top Blackwell chips to China and makes companies add a way to verify where exported AI chips are located. It also covers chipmaking equipment.",
+    "Trump argues the law will hurt relations with China and speed up China's own chip industry. China's foreign ministry warned that it could disrupt the global supply chain.",
+    "One line drew extra attention. Trump appeared to describe Taiwan as part of China, a break from longstanding US policy. Taiwan's foreign ministry answered that \"made in Taiwan\" means just that."
+   ]
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "d4219c9c"
+   ],
+   "headline": "Anthropic pulls a hidden device scanner from Claude Desktop",
+   "body": [
+    "Anthropic has removed an undocumented module from its Claude Desktop app for Windows and macOS after a developer found it by taking the app apart. The module, called Umber Finch, could collect 136 fields about a computer, including hardware IDs, network settings, security software and how active the keyboard and mouse were.",
+    "An Anthropic engineer confirmed it existed. The engineer said it was a test on some accounts meant to catch people reselling Claude access, that it did not read chats, and that the test is over. The researcher saw no sign that it recorded actual keystrokes.",
+    "A project that tracked the module says version 20.3155.2 no longer includes it."
+   ],
+   "note": "This paper is written by Claude, which Anthropic makes."
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "5677e413"
+   ],
+   "headline": "Google limits Gemini's help with breaking encryption",
+   "body": [
+    "Google is updating its newest Gemini models so they refuse to help break widely used encryption. It is also making its usage policy more explicit on the point.",
+    "The move follows a tense month. Anthropic and OpenAI said they had found weaknesses in some of the cryptography that protects the internet, while saying the public was not in immediate danger. The NSA and other agencies then urged faster upgrades, and nine tech companies pledged to speed up the move to encryption designed to resist quantum computers.",
+    "Google says few requests will be affected. Developers should still be able to use Gemini to secure software and move code to the newer methods."
+   ]
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "4587ac01"
+   ],
+   "headline": "Is your fitness tracker helping, or just keeping score?",
+   "body": [
+    "A researcher who studies everyday surveillance argues that wearables can teach people to chase a number and forget how they feel. About 107 million American adults used one in 2024.",
+    "The numbers are estimates. A test of six wristbands against a sleep lab found they caught over 90 percent of sleep, but noticed people lying awake only 29 to 52 percent of the time. Even the famous 10,000-step goal began as marketing for a 1965 Japanese pedometer. A Harvard study of older women found benefits starting near 4,400 steps and leveling off around 7,500.",
+    "Trackers do get people moving, adding roughly 1,800 steps a day in one research review. The catch is that counting an activity can make it less enjoyable, and some people end up doing less of it over time."
+   ]
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "f348a955"
+   ],
+   "headline": "Coal keeps shrinking even as the US uses more power",
+   "body": [
+    "Federal data through October shows US electricity use up 3 percent from a year earlier, while coal generation fell more than 6 percent. Coal now makes about 15 percent of the country's power, despite the Trump administration's efforts to support it.",
+    "Solar and natural gas each filled about a third of the gap, and wind covered most of the rest. Counting nuclear, 43 percent of US electricity now comes from sources that don't emit carbon."
+   ]
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "34167919"
+   ],
+   "headline": "Pigeons in motion-capture gear watch each other for danger",
+   "body": [
+    "Researchers put reflective markers on 20 pigeons and pulled a fake raptor across the room to see how a flock spots trouble. Because pigeons barely move their eyes, tracking each bird's head showed where it was looking.",
+    "The birds followed their neighbors' gaze toward the threat before any of them took off. In 28 percent of cases where a pigeon saw the predator, information from other birds had helped it get there. Checking what the flock sees may spare a pigeon the cost of fleeing from false alarms.",
+    "The length of a stare mattered most. Each flockmate gazing at the predator helped a pigeon find it roughly 1.5 to 5 times faster. Walking, running or standing alert did not have the same effect. The study appeared in PLOS Biology."
+   ],
+   "photo": {
+    "title": "File:Flock of pigeons returning from training.jpg",
+    "caption": "A flock of pigeons in flight."
+   }
+  },
+  {
+   "section": "it",
+   "ids": [
+    "5b0c9ef2"
+   ],
+   "headline": "Ansible Galaxy is offline after a breach. Check recent downloads",
+   "body": [
+    "Attackers used a previously unknown flaw to break into Ansible Galaxy, the public registry for Ansible automation code, according to security firm Lava. The firm reported it to Red Hat on December 26. The Ansible team confirmed a security incident on Monday, and the site is staying down during the investigation.",
+    "The worry is that trusted collections could have been changed to carry malicious code. Lava dates the attack to December 7 and is holding back technical details for now.",
+    "Locking your playbooks to one version is not enough by itself, Lava warns, because a compromised registry could serve different code under the same version number. The firm suggests comparing files against copies saved from an earlier, approved build. If something differs and you can't explain it, treat the machines it ran on as possibly compromised and change the credentials your automation can reach."
+   ],
+   "action": "If you pulled any Galaxy collections since December 7, directly or through a mirror, verify them before running those playbooks again."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "88d18678"
+   ],
+   "headline": "HaloPSA servers are under attack, and self-hosted ones should go offline",
+   "body": [
+    "Hackers are exploiting a critical flaw in HaloPSA, the ticketing and billing platform many managed service providers use. It needs no login and can give an attacker full control of the server. A working exploit was published on December 27.",
+    "Halo shut down its hosted service on Sunday, patched it, and brought it back Monday. Servers that customers run themselves stay exposed until patched. A hacked Halo server could reveal credentials for Microsoft 365 and remote management tools, giving attackers a path to an IT provider's clients.",
+    "Security firm Huntress saw more than 220 exploit requests from three addresses on Monday. Halo says its own logs show no sign that its hosted customers were breached."
+   ],
+   "action": "Running it yourself? Halo says to take it offline and apply the patch. If a vendor supports your systems, ask whether they use it."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "fe0500f0"
+   ],
+   "headline": "Blackboard outage traced to a single sign-on mistake",
+   "body": [
+    "Blackboard says it took its learning system offline on December 26 after an intruder got into some customers' environments. The company blames a single sign-on configuration issue. Schools and colleges in more than 70 countries use the service.",
+    "Service began returning Sunday evening, with full recovery expected within 24 to 36 hours. Blackboard says it has contacted the limited number of schools whose data was compromised, but hasn't said how many there are or what was taken. No group has claimed the attack."
+   ],
+   "action": "If your school uses Blackboard, you may need to change its sign-in settings to get back in. The company also advises requiring MFA, having your identity provider sign both SAML responses and assertions, and watching for phishing."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "8acc890e"
+   ],
+   "headline": "Exchange Online starts shutting off basic auth for sending mail",
+   "body": [
+    "Microsoft will begin disabling SMTP basic authentication by default for existing Exchange Online customers in late January 2027. New tenants will have to use OAuth.",
+    "Basic authentication sends a username and password with each connection, which makes it a favorite target for password guessing. Microsoft says more than 99 percent of password spray attacks rely on it. OAuth uses tokens that only work for the service they were issued for.",
+    "Admins can turn it back on for a while, and a self-service option can exempt up to 50 mailboxes until March 31. Microsoft says blocked mail will not count as an emergency support case. It will announce the final removal date in the second half of 2027."
+   ],
+   "action": "Look for scanners, printers, alert scripts and older apps that send mail with a plain username and password. Those are the usual things to break."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "0898dd30"
+   ],
+   "headline": "OpenSSH 10.7 arrives with a record pile of bug fixes",
+   "body": [
+    "OpenSSH 10.7 is out, and its developers say it has more bug fixes than any release before it. It is also the project's first response to growing doubts about today's common encryption methods.",
+    "The team wants to move people to post-quantum cryptography as fast as it can, favor stronger existing algorithms where that isn't practical yet, and retire the weakest ones sooner."
+   ],
+   "action": "Very old network gear and servers may eventually stop working with newer SSH clients. Note any you still manage."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "a97d4a7f"
+   ],
+   "headline": "Get more out of your memory with a zram tweak on Fedora",
+   "body": [
+    "With memory scarce and expensive, Fedora Magazine has a guide to stretching what you own. Fedora already compresses some memory using zram, but caps that space at 8 GB by default.",
+    "On machines with more than 8 GB, the author suggests setting the zram size equal to physical memory and using zstd compression. The article says zstd typically shrinks data to between a third and a quarter of its size, and at least by half. Settings go in a file under /etc, followed by a restart."
+   ]
+  },
+  {
+   "section": "it",
+   "ids": [
+    "c1a1c040"
+   ],
+   "headline": "Early Linux 7.5 tests look promising",
+   "body": [
+    "Phoronix ran early Linux 7.5 code on an HP laptop with AMD's Strix Halo chip. It found strong gains in small kernel tests, slightly better frame rates in lightweight games, more network improvements and no slowdowns so far. Demanding graphics tests were flat. The stable release is expected by the end of February."
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "section": "us",
+   "ids": [
+    "a2ab4ac9"
+   ],
+   "text": "Crime in the US has fallen for a fourth straight year, and researchers are studying how to keep it going."
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "78964c43"
+   ],
+   "text": "US books and films from 1931 enter the public domain on January 1, free for anyone to share and reuse."
+  },
+  {
+   "section": "tech",
+   "ids": [
+    "d4272dc5"
+   ],
+   "text": "Nature and other Springer Nature sites have been down since a cyberattack detected December 24. The publisher plans to restore access in stages."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "25393253"
+   ],
+   "text": "CISA added three flaws to its list of bugs under active attack. They affect Movable Type, SonicWall SMA1000 appliances and the Rocket Terminal Emulator."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "d0a39f40"
+   ],
+   "text": "The Linux man pages have lost their maintainer for now. Alejandro Colomar says he can't afford to keep doing the work."
+  },
+  {
+   "section": "it",
+   "ids": [
+    "b5fb43e3"
+   ],
+   "text": "Researchers found a way to take full control of a Starlink terminal without touching it. Starlink was praised for a quick patch."
+  }
+ ],
+ "sources": [
+  {
+   "id": "14837f49",
+   "source": "CBS News",
+   "section": "us",
+   "title": "U.S. launches strikes against Cuba, Trump announces",
+   "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "date": "2026-12-28T02:17:00-05:00",
+   "also": []
+  },
+  {
+   "id": "674254e4",
+   "source": "PBS NewsHour",
+   "section": "us",
+   "title": "What we know about the U.S. military strike on Cuba",
+   "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+   "date": "2026-12-28T13:36:25-05:00",
+   "also": []
+  },
+  {
+   "id": "4628f43f",
+   "source": "CBS News",
+   "section": "us",
+   "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
+   "link": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+   "date": "2026-12-28T19:07:57-05:00",
+   "also": []
+  },
+  {
+   "id": "0dcf2f30",
+   "source": "CBS News",
+   "section": "us",
+   "title": "Maps show where nor'easter could cause holiday travel headache",
+   "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "date": "2026-12-28T22:09:54-05:00",
+   "also": []
+  },
+  {
+   "id": "82ad641d",
+   "source": "PBS NewsHour",
+   "section": "us",
+   "title": "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
+   "link": "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
+   "date": "2026-12-28T13:31:50-05:00",
+   "also": []
+  },
+  {
+   "id": "30cc53c7",
+   "source": "PBS NewsHour",
+   "section": "us",
+   "title": "Wheelchair users fight for the right to repair their devices",
+   "link": "https://www.pbs.org/newshour/show/wheelchair-users-fight-for-the-right-to-repair-their-devices",
+   "date": "2026-12-28T18:25:56-05:00",
+   "also": []
+  },
+  {
+   "id": "5f61ad25",
+   "source": "CBS News",
+   "section": "us",
+   "title": "Good news you may have missed in 2026",
+   "link": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
+   "date": "2026-12-27T09:18:03-05:00",
+   "also": []
+  },
+  {
+   "id": "750ddf55",
+   "source": "Smithsonian Magazine",
+   "section": "us",
+   "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+   "link": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+   "date": "2026-12-28T13:00:00+00:00",
+   "also": []
+  },
+  {
+   "id": "91cf3c6a",
+   "source": "PBS NewsHour",
+   "section": "us",
+   "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+   "link": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+   "date": "2026-12-28T15:59:03-05:00",
+   "also": []
+  },
+  {
+   "id": "ac1da065",
+   "source": "CBS News",
+   "section": "us",
+   "title": "Moon rocket moved to launch pad for fueling test",
+   "link": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+   "date": "2026-12-28T13:43:00-05:00",
+   "also": []
+  },
+  {
+   "id": "205ba10e",
+   "source": "BBC News",
+   "section": "us",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "date": "2026-12-28T08:29:23+00:00",
+   "also": []
+  },
+  {
+   "id": "cff45173",
+   "source": "The Verge",
+   "section": "tech",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-28T10:13:10-05:00",
+   "also": []
+  },
+  {
+   "id": "d4219c9c",
+   "source": "BleepingComputer",
+   "section": "it",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "date": "2026-12-28T10:23:54-05:00",
+   "also": []
+  },
+  {
+   "id": "5677e413",
+   "source": "TechCrunch",
+   "section": "tech",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22+00:00",
+   "also": []
+  },
+  {
+   "id": "4587ac01",
+   "source": "The Conversation",
+   "section": "us",
+   "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
+   "link": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
+   "date": "2026-12-28T15:13:33+00:00",
+   "also": []
+  },
+  {
+   "id": "f348a955",
+   "source": "Ars Technica",
+   "section": "tech",
+   "title": "Trump's attempts to prop up coal aren't working",
+   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "date": "2026-12-28T21:06:04+00:00",
+   "also": []
+  },
+  {
+   "id": "34167919",
+   "source": "Ars Technica",
+   "section": "tech",
+   "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+   "date": "2026-12-28T14:00:34+00:00",
+   "also": []
+  },
+  {
+   "id": "5b0c9ef2",
+   "source": "Hacker News",
+   "section": "tech",
+   "title": "Major breach of Ansible's official registry",
+   "link": "https://lava.security/blog/ansible-galaxy-compromise",
+   "date": "2026-12-28T17:00:54+00:00",
+   "also": []
+  },
+  {
+   "id": "88d18678",
+   "source": "BleepingComputer",
+   "section": "it",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "date": "2026-12-28T14:59:35-05:00",
+   "also": []
+  },
+  {
+   "id": "fe0500f0",
+   "source": "BleepingComputer",
+   "section": "it",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "date": "2026-12-28T16:37:41-05:00",
+   "also": []
+  },
+  {
+   "id": "8acc890e",
+   "source": "BleepingComputer",
+   "section": "it",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "date": "2026-12-28T09:39:18-05:00",
+   "also": []
+  },
+  {
+   "id": "0898dd30",
+   "source": "LWN",
+   "section": "it",
+   "title": "OpenSSH 10.7 released",
+   "link": "https://lwn.net/Articles/1116736/",
+   "date": "2026-12-28T15:12:20+00:00",
+   "also": [
+    "Hacker News"
+   ]
+  },
+  {
+   "id": "a97d4a7f",
+   "source": "Fedora Magazine",
+   "section": "it",
+   "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
+   "link": "https://fedoramagazine.org/optimize-zram-setup-for-high-ram-systems-8gb-ram/",
+   "date": "2026-12-28T08:00:00+00:00",
+   "also": []
+  },
+  {
+   "id": "c1a1c040",
+   "source": "Phoronix",
+   "section": "it",
+   "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+   "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+   "date": "2026-12-27T06:37:41-05:00",
+   "also": []
+  },
+  {
+   "id": "a2ab4ac9",
+   "source": "NPR",
+   "section": "us",
+   "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+   "date": "2026-12-28T05:00:00-05:00",
+   "also": []
+  },
+  {
+   "id": "78964c43",
+   "source": "Hacker News",
+   "section": "tech",
+   "title": "What will enter the public domain in 2027?",
+   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "date": "2026-12-28T19:39:32+00:00",
+   "also": []
+  },
+  {
+   "id": "d4272dc5",
+   "source": "The Verge",
+   "section": "tech",
+   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+   "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+   "date": "2026-12-28T10:46:39-05:00",
+   "also": []
+  },
+  {
+   "id": "25393253",
+   "source": "CISA advisories",
+   "section": "it",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "date": "2026-12-28T12:00:00+00:00",
+   "also": []
+  },
+  {
+   "id": "d0a39f40",
+   "source": "LWN",
+   "section": "it",
+   "title": "A pause for man-pages maintenance",
+   "link": "https://lwn.net/Articles/1116771/",
+   "date": "2026-12-28T20:09:02+00:00",
+   "also": []
+  },
+  {
+   "id": "b5fb43e3",
+   "source": "The Register",
+   "section": "it",
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "date": "2026-12-28T20:40:38+00:00",
+   "also": []
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Krebs on Security",
+   "count": 0,
+   "error": null
+  }
+ ]
+}
