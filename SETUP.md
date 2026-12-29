@@ -1,7 +1,7 @@
 # Guided setup
 
 These are instructions for Claude Code. The person asked you to help them set up their own daily Kobo newspaper.
-README.md has the same steps in more detail. Read it, `settings.json` and `.github/workflows/paper.yml` first.
+MANUAL.md has the same steps in more detail. Read it, `settings.json` and `.github/workflows/paper.yml` first.
 
 ## How to help
 
@@ -21,7 +21,7 @@ README.md has the same steps in more detail. Read it, `settings.json` and `.gith
 1. Check for Python 3.12 or newer, Node.js 22.19 or newer, and that `claude` runs in a terminal. Ask before installing
    anything.
 2. Install what `requirements.txt` lists, in a virtual environment if the system needs one.
-3. Run both sets of tests (the commands are in README.md).
+3. Run both sets of tests (the commands are in MANUAL.md).
 
 ## Stage 2: Make it theirs
 
@@ -61,7 +61,7 @@ README.md has the same steps in more detail. Read it, `settings.json` and `.gith
 2. **Ask first,** then put this project in a new **private** repo on their account. If the folder already points to the
    project it came from, make their own repo the one you push to. Check that the repo is private before pushing.
 3. Have them open **Settings > Secrets and variables > Actions** in that repo and add the four secrets from the table in
-   README.md, one at a time. Tell them where each one comes from. For `KOBO_DAILY_PATH`, they copy the last part of
+   MANUAL.md, one at a time. Tell them where each one comes from. For `KOBO_DAILY_PATH`, they copy the last part of
    their private address, with no slashes.
 4. **Ask first,** then run the **Make the paper** workflow once and watch it finish. A paper with today's date won't come
    again through Sync if the Kobo already has one, so check the page instead.
@@ -72,4 +72,4 @@ README.md has the same steps in more detail. Read it, `settings.json` and `.gith
 ## Finish
 
 Tell them, in a few lines: when the paper comes, to tap **Sync now**, what happens if a morning fails, how to ask for
-changes, that the Claude token lasts a year, and where README.md explains how to turn it all off.
+changes, that the Claude token lasts a year, and where MANUAL.md explains how to turn it all off.
