@@ -80,6 +80,31 @@ mark means no new paper went out. Open that run to see which step stopped, then 
 
 Nothing breaks on the Kobo. **Sync now** just brings nothing new, and the last paper stays where it is.
 
+## Change your paper
+
+Edit `settings.json`:
+
+| Setting | What it changes |
+|---|---|
+| `name` | The name on the cover |
+| `timezone` | Which day counts as today, like `America/Chicago` |
+| `minutes` | How long the paper takes to read |
+| `reader` | Who you are, what you like and what to leave out, in plain words. This matters most |
+| `model` | Which Claude model writes it. Bigger ones use more of your plan |
+| `photos` | The most photos in one paper |
+| `keep_days` | How many days a paper stays before Sync takes it off |
+| `sync_button` | `true` for **Sync now**, `false` for only the download page |
+| `sections` | Each section's title and color. Dark colors look best |
+| `sources` | The news feeds. Each one's `section` must match one of your `sections` |
+| `max_age_hours` | How old a story can be |
+
+- **Tone and writing rules** are in `CLAUDE.md`. The limit on politics, about a third of the paper, is in `daily.py`.
+- **The time it runs** is near the top of `.github/workflows/paper.yml`, in UTC.
+- **Check new feeds** with `python3 fetch.py feeds`.
+
+If GitHub makes your paper, commit and push the change to your own private copy, or it will keep using the old settings. You'll
+see it in the next day's paper.
+
 ## Without the Sync button
 
 Open your private address in the Kobo's web browser and tap **Download today's paper**. It lands in My Books. If you

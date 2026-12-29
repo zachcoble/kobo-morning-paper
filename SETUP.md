@@ -73,3 +73,19 @@ MANUAL.md has the same steps in more detail. Read it, `settings.json` and `.gith
 
 Tell them, in a few lines: when the paper comes, to tap **Sync now**, what happens if a morning fails, how to ask for
 changes, that the Claude token lasts a year, and where MANUAL.md explains how to turn it all off.
+
+## Changing it later
+
+Use this part when the person already has a working paper and wants to change it. Skip the stages above.
+
+1. Work out what they want, and ask only if it's unclear. "Change your paper" in MANUAL.md says where each setting lives.
+2. Change only what they asked for. Likes and dislikes go in `reader` in `settings.json`. If they want more or less politics,
+   also change the line about it in `daily.py`.
+3. For a new news site, use only its official RSS or Atom feed and check that it loads with `python3 fetch.py feeds`. If it has
+   none, say so and suggest one that does. If a section is removed, move or remove its sources too.
+4. For a new time, change the schedule in `.github/workflows/paper.yml`. It's in UTC. Aim for about three hours early.
+5. Run both sets of tests, then show them what changed in plain words.
+6. Offer a preview with `python3 daily.py --force`. It takes several minutes and uses some of their Claude plan.
+7. **Ask first,** then commit and push to their own **private** repo, so the next morning's paper uses it. Check that the repo
+   is theirs and private. If they don't use GitHub for this, the change applies the next time they run `daily.py`.
+8. Tell them when they'll see it. A paper already on the Kobo won't change.

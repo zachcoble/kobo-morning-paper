@@ -33,8 +33,9 @@ Once it's set up, it can run every morning by itself, even with your computer of
 
 - A Kobo e-reader and its USB cable
 - A computer for the setup
-- A [Claude Pro](https://claude.com/pricing) plan, $20 a month
-- Free [GitHub](https://github.com/signup) and [Cloudflare](https://dash.cloudflare.com/sign-up) accounts, which make and deliver the paper
+- A [Claude Pro](https://claude.com/pricing) plan, $20 a month. This is the only thing you pay for
+- A free [GitHub](https://github.com/signup) account, which runs it each morning
+- A free [Cloudflare](https://dash.cloudflare.com/sign-up) account, which delivers the paper to your Kobo
 
 ## Make your own
 
@@ -51,6 +52,27 @@ I'm not technical, so do the technical steps yourself and explain each one in pl
 Stop and wait when you need me to sign in, make a choice or plug in my Kobo.
 Never ask me to paste a password or key into this chat.
 ```
+
+## Make it yours
+
+You're not stuck with my version, or with your first one. To change your paper, open your project folder in Claude Code and say
+what you want in plain words:
+
+```
+Read "Changing it later" in SETUP.md. I want to change my newspaper:
+more science, less politics, and make it a 10-minute read.
+```
+
+Swap in your own changes. A few ideas:
+
+- **Topics:** "Add a sports section" or "Drop the homelab section"
+- **News sites:** "Add my local paper" or "Stop using The Verge"
+- **Length and photos:** "Make it 5 minutes" or "Use fewer photos"
+- **Look:** "Call it The Daily Zach" or "Make the tech section purple"
+- **Time:** "Have it ready by 6 AM"
+
+Your next new paper will have the changes. Like doing it by hand? Almost everything is in [`settings.json`](settings.json), and
+the [technical guide](MANUAL.md#change-your-paper) explains each setting.
 
 ## Before you try it
 
