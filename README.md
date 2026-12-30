@@ -86,8 +86,6 @@ skip that part.
 
 Claude can also get a story wrong, so check the source on anything important.
 
-If you try it and get stuck, [tell me where](../../issues). I want to make this easier.
-
 **Zach Coble** &nbsp;/&nbsp; [GitHub](https://github.com/zachcoble) &nbsp;/&nbsp; [X](https://x.com/ZachCoble)
 
 ## Credits
