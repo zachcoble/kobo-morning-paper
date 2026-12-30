@@ -20,7 +20,7 @@ I saw people on Twitter making their own newspapers and wanted one for my e-read
   at home.
 - **Other people should be able to copy it,** even if they've never written a line of code.
 
-Mine is called *The Morning Uplink*, and it covers US news, tech and AI, and homelab stuff. Name yours whatever you want and
+Mine is just called *Newspaper*, and it covers US news, tech and AI, and homelab stuff. Name yours whatever you want and
 fill it with whatever you're into.
 
 ## How it works
