@@ -6,6 +6,8 @@ I wanted to wake up, grab my Kobo and read a newspaper made for me. So I built o
 
 You pick the topics. Claude reads the news and writes a 15-minute paper. You tap **Sync now**, and it's on your Kobo.
 
+**Runs on:** a Kobo, a $20/month Claude Pro plan, and free GitHub and Cloudflare accounts. No server and no separate API bill.
+
 **[Download](../../archive/refs/heads/main.zip)** &nbsp;/&nbsp; **[Set it up](#make-your-own)** &nbsp;/&nbsp; **[Technical guide](MANUAL.md)**
 
 ## Why I made it
@@ -92,7 +94,7 @@ If you try it and get stuck, [tell me where](../../issues). I want to make this 
 
 - **Eclipse photo in the picture above:** [Thomas Shahan](https://commons.wikimedia.org/wiki/File:4-8-2024_total_solar_eclipse_totality_w-_corona_and_plasma_-_Heavener,_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg),
   [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped with stronger colors. The pages are from a real sample
-  paper with its stories reordered, and the e-readers are drawn.
+  paper with its name changed and stories reordered, and the e-readers are drawn.
 - **Photos in your own papers** are Creative Commons or public domain, credited under each one.
 - **Sync:** [Calibre-Web](https://github.com/janeczku/calibre-web) and Calibre-Web Automated showed how the Kobo's sync
   works. This is a separate program and includes none of their code.
